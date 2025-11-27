@@ -1,0 +1,87 @@
+body {
+    font-family: Inter, Arial;
+    background: #f7f9fc;
+    margin: 0;
+    padding: 0
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px
+}
+
+.header {
+    background: #1f2937;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px
+}
+
+.flex {
+    display: flex;
+    gap: 20px
+}
+
+.employee-card {
+    padding: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: white
+}
+
+.task {
+    background: #f3f4f6;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 8px 0
+}
+
+.btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: white
+}
+
+.btn-primary:hover {
+    background: #1e40af
+}
+
+.filter-btn {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    background: white;
+    cursor: pointer
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb
+}
+
+input,
+select {
+    padding: 10px;
+    width: 100%;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1
+}
